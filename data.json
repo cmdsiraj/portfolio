@@ -15,7 +15,7 @@
     "avatar": "assets/avatar.jpg",
     "resumePdf": "assets/resume.pdf"
   },
-  "about": "I'm a graduate student in AI and Business Analytics at USF (GPA 3.93) who operates across three domains: I engineer reliable software - REST APIs, clean backend architecture, and full-stack features; I build AI systems - multi-agent LLM pipelines, RAG frameworks, and production-grade ML workflows; and I design data infrastructure - real-time Kafka/Spark ETL pipelines, analytics dashboards, and scalable storage solutions. My goal is always the same: turn complex problems into working, production-quality systems.",
+  "about": "I'm an AI engineer with an M.S. in AI and Business Analytics from USF (GPA 3.93), working across three domains: I engineer reliable software - REST APIs, clean backend architecture, and full-stack features; I build AI systems - multi-agent LLM pipelines, RAG frameworks, and production-grade ML workflows; and I design data infrastructure - real-time Kafka/Spark ETL pipelines, analytics dashboards, and scalable storage solutions. My goal is always the same: turn complex problems into working, production-quality systems.",
   "education": [
     {
       "school": "University of South Florida",
@@ -29,7 +29,8 @@
         "Big Data for Business",
         "Cloud Solution Architect",
         "Advanced Database Management Systems",
-        "Application Development for Analytics"
+        "Application Development for Analytics",
+        "AI for Business"
       ]
     },
     {
@@ -51,6 +52,29 @@
     }
   ],
   "experience": [
+    {
+      "role": "AI Engineer Intern",
+      "company": "Conifer Health Solutions (Tenet Healthcare)",
+      "location": "Dallas, TX",
+      "period": "Jun 2026 - Dec 2026",
+      "type": "Internship",
+      "bullets": [
+        "Built a trauma abstraction pipeline in Python, taken from proof of concept to production, that pulls patient data through FHIR APIs and documents and runs Gemini on it, cutting case abstraction time from 3-4 hours to 5-10 minutes.",
+        "Built a loop framework that drafts field instructions, tests them for overfitting and underfitting and scores them against ground truth, cutting instruction build time from 1-2 months to 2 weeks per facility with automation.",
+        "Designed an ICD-10-PCS recommender that shows an LLM only the valid options at each level of the code tree; it reached 81.8% recall on the team's test set and is gradually moving into production.",
+        "Built a Next.js frontend for human abstractors and deployed the framework's backend on GCP Cloud Run.",
+        "Built an agent with Google's Agent Development Kit that allocates user permissions on GCP projects and BigQuery tables."
+      ],
+      "tags": [
+        "Python",
+        "Gemini",
+        "FHIR",
+        "GCP",
+        "Google ADK",
+        "Next.js",
+        "AI Engineering"
+      ]
+    },
     {
       "role": "Graduate Assistant",
       "company": "University of South Florida",
@@ -77,16 +101,16 @@
       "tags": ["Python", "Data Engineering", "ETL", "JSON", "Schema Mapping", "Survey Analytics"]
     },
     {
-      "role": "Software Development Engineer",
+      "role": "Software Development Engineer Intern",
       "company": "EX Squared",
       "location": "Faridabad, India",
       "period": "Jan 2024 - Jul 2024",
       "type": "Internship",
       "bullets": [
-        "Led backend development using CLEAN architecture, building RESTful APIs with ASP.NET, reducing integration time by 30%.",
-        "Designed and deployed an MS SQL database managing 1000+ vendor and expense records with secure access control.",
-        "Developed front-end features with JavaScript ES6 and integrated vendor management, invoice generation, and document signing, improving process efficiency by 25%.",
-        "Enabled secure file storage in Azure Blob Storage and integrated PDF generation and automated email features, cutting document turnaround time by 40%."
+        "Built RESTful APIs in ASP.NET Core with Clean Architecture for vendor onboarding, billing and contract execution, reducing third-party integration time.",
+        "Designed relational schemas and transaction logic in MS SQL Server for 1,000+ vendor accounts.",
+        "Developed front-end features with JavaScript ES6 and integrated vendor management, invoice generation, and document signing, improving process speed.",
+        "Enabled secure file storage in Azure Blob Storage and integrated PDF generation and automated email features, cutting document turnaround time."
       ],
       "tags": ["ASP.NET", "MS SQL", "Azure", "JavaScript", "CLEAN Architecture"]
     }
@@ -113,7 +137,7 @@
       "bullets": [
         "Scoring across four dimensions: skill relevance with staleness decay, confidence aggregated from resumes and reviews, partial category credit, and sentiment modifiers from performance review text.",
         "Used Claude (AWS Bedrock) for skill normalisation and hierarchical grouping, handling synonyms and skill variants automatically.",
-        "96.2% fit accuracy on a test dataset of 9 employees × 5 roles, correctly separating managerial vs. IC requirements."
+        "Average NDCG@3 of 0.97 against a manually defined ground truth on a synthetic set of 5 jobs and 9 employees."
       ],
       "tags": ["AWS Bedrock", "Claude", "Python", "Pandas", "LLM", "AI Engineering"],
       "domain": "AI Engineering",
@@ -193,9 +217,9 @@
     }
   ],
   "skills": {
-    "Software Engineering": ["Python", "Java", "C#", "JavaScript", "React", "Node.js", "FastAPI", "ASP.NET", "REST APIs", "Git", "Docker", "Postman"],
-    "AI Engineering": ["TensorFlow", "Keras", "Scikit-learn", "LangChain", "LangGraph", "AWS Bedrock", "FAISS", "SentenceTransformers", "RAG", "Multi-Agent Systems"],
-    "Data Engineering": ["Apache Kafka", "PySpark", "Spark Streaming", "MongoDB", "MySQL", "Pandas", "NumPy", "Tableau", "Power BI", "AWS S3", "AWS EC2", "Snowflake"]
+    "Software Engineering": ["Python", "Java", "C#", "JavaScript", "React", "Next.js", "Node.js", "FastAPI", "ASP.NET", "REST APIs", "Git", "Docker", "Postman"],
+    "AI Engineering": ["Gemini", "Google ADK", "Vertex AI", "Prompt Engineering", "Claude Code", "TensorFlow", "Keras", "Scikit-learn", "LangChain", "LangGraph", "AWS Bedrock", "FAISS", "SentenceTransformers", "RAG", "Multi-Agent Systems"],
+    "Data Engineering": ["Apache Kafka", "PySpark", "Spark Streaming", "MongoDB", "MySQL", "MS SQL Server", "BigQuery", "Pandas", "NumPy", "Tableau", "Power BI", "AWS S3", "AWS EC2", "Snowflake"]
   },
   "certifications": [
     {
